@@ -1,0 +1,9 @@
+#EXTM3U
+#EXTINF:-1, EVENTO 1
+https://d10.merichunidya.com:1686/hls/ecdfhd.m3u8?md5=ERO0nQCBlarHYWEfpiCLEA&expires=1757463121
+#EXTINF:-1, EVENTO 2
+https://d2.merichunidya.com:1686/hls/espnar.m3u8?md5=mfgVcjxAVe8-uokc35RSDw&expires=1757463231
+#EXTINF:-1, EVENTO 3
+https://d10.merichunidya.com:1686/hls/latina.m3u8?md5=EuevK9Yuyg2dUtD9S_pfeQ&expires=1757463317
+#EXTINF:-1, EVENTO 4
+https://d2.merichunidya.com:1686/hls/winlive.m3u8?md5=UzT3QdLhJTWAGriKjiTM_w&expires=1757463385
